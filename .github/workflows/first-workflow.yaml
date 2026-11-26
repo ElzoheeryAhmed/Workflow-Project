@@ -13,6 +13,9 @@ jobs:
                ls -ltra
                cat zoheery.txt
 
+            - name: Install cowsay
+              run: sudo apt-get update && sudo apt-get install -y cowsay
+   
             - name: Create ASCII Artwork
               run:
                 cowsay -f dragon "Run for cover, I am a DRAGON....RAWR" >> dragon.txt
