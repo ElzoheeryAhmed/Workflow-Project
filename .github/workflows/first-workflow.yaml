@@ -14,5 +14,5 @@ jobs:
                cat zoheery.txt
 
             - name: Executing shell-scripting
-              run: ./.github/workflows/assci-script.sh
+              run: ./assci-script.sh
             
