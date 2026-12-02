@@ -18,8 +18,11 @@ jobs:
     deploy_on_windows:
         runs-on: windows-latest
         steps:
+            - name: Start Docker service
+              run: Start-Service docker
+              
             - name: Echo Docker Details
               run: docker info
-              
+
             - name: Run Images
               run: docker run hello-world
