@@ -12,8 +12,10 @@ jobs:
                 os: [ubuntu-latest, windows-latest]
                 image: [hello-world, alpine, busybox]
                 exclude:
-                    - os: windows-latest
-                      image: [alpine,busybox]
+                - os: windows-latest
+                  image: alpine
+                - os: windows-latest
+                  image: busybox
                     
         runs-on: ${{ matrix.os }}
         steps:
