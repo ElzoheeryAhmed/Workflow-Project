@@ -12,8 +12,8 @@ jobs:
                 image: [hello-world, alpine, busybox]
         runs-on: ${{ matrix.os }}
         steps:
-            - name: Start Docker service
-              run: Start-Service docker
+            #- name: Start Docker service
+             # run: Start-Service docker
               
             - name: Echo Docker Details
               run: docker info
